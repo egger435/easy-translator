@@ -1,0 +1,4 @@
+# Easy Translator · 直接运行依赖
+openai>=1.0.0        # OpenAI 兼容模型 API
+pyperclip>=1.8.2     # Windows 剪贴板文本读写
+PySide6>=6.5.0       # 窗口、系统托盘与主题 UI

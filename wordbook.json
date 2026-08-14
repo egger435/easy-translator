@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "versatile",
+      "meaning": "多才多艺的；用途广泛的",
+      "added_at": "2026-08-14",
+      "selected_count": 6,
+      "is_lemma": false
+    },
+    {
+      "word": "thread",
+      "meaning": "n. 线；线索；线程",
+      "added_at": "2026-08-14",
+      "selected_count": 0,
+      "is_lemma": true
+    },
+    {
+      "word": "subtle",
+      "meaning": "微妙的；不易察觉的",
+      "added_at": "2026-08-14",
+      "selected_count": 3,
+      "is_lemma": false
+    },
+    {
+      "word": "sophisticated",
+      "meaning": "复杂精密的；老练的",
+      "added_at": "2026-08-14",
+      "selected_count": 10,
+      "is_lemma": false
+    },
+    {
+      "word": "resilient",
+      "meaning": "有韧性的；能迅速恢复的",
+      "added_at": "2026-08-14",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "pragmatic",
+      "meaning": "务实的；注重实际的",
+      "added_at": "2026-08-14",
+      "selected_count": 5,
+      "is_lemma": false
+    },
+    {
+      "word": "polls",
+      "meaning": "轮询；定期检查",
+      "added_at": "2026-08-14",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "meticulous",
+      "meaning": "一丝不苟的；非常仔细的",
+      "added_at": "2026-08-14",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "inevitable",
+      "meaning": "不可避免的；必然发生的",
+      "added_at": "2026-08-14",
+      "selected_count": 3,
+      "is_lemma": false
+    },
+    {
+      "word": "generic",
+      "meaning": "通用的",
+      "added_at": "2026-08-14",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "deteriorate",
+      "meaning": "恶化；变坏",
+      "added_at": "2026-08-14",
+      "selected_count": 4,
+      "is_lemma": false
+    },
+    {
+      "word": "conventional",
+      "meaning": "传统的；常规的",
+      "added_at": "2026-08-14",
+      "selected_count": 8,
+      "is_lemma": false
+    },
+    {
+      "word": "contemplate",
+      "meaning": "仔细考虑；沉思",
+      "added_at": "2026-08-14",
+      "selected_count": 3,
+      "is_lemma": false
+    },
+    {
+      "word": "coherent",
+      "meaning": "连贯的；条理清楚的",
+      "added_at": "2026-08-14",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "ambiguous",
+      "meaning": "含糊不清的；有歧义的",
+      "added_at": "2026-08-14",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "earmuffs",
+      "meaning": "耳罩（用于保暖或防噪音的护耳用具）",
+      "added_at": "2026-08-13T23:42:29+08:00",
+      "selected_count": 1,
+      "is_lemma": false
+    },
+    {
+      "word": "uniformly",
+      "meaning": "adv. 均匀地；一致地",
+      "added_at": "2026-08-13",
+      "selected_count": 1,
+      "is_lemma": false
+    }
+  ]
+}

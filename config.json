@@ -1,0 +1,17 @@
+{
+  "hotkey": "ctrl+alt+t",
+  "theme": "dark",
+  "auto_start": true,
+  "startup_review": true,
+  "api": {
+    "base_url": "https://api.deepseek.com",
+    "api_key": "",
+    "model": "deepseek-v4-flash",
+    "timeout": 10
+  },
+  "translation": {
+    "target_language": "auto",
+    "auto_difficult_words": false,
+    "system_prompt": "你是一名专业翻译，请将用户输入准确翻译为目标语言，只输出译文，不要任何解释或额外内容。"
+  }
+}
